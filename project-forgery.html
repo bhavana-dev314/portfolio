@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Image Forgery Detection — Bokka Bhavana</title>
+  <link rel="stylesheet" href="project-pages.css">
+</head>
+<body>
+
+  <header class="pp-header">
+    <a href="index.html" class="brand">← Back to Portfolio</a>
+    <nav class="pp-topnav">
+      <a href="#overview">Overview</a>
+      <a href="#tech">Tech</a>
+      <a href="#results">Results</a>
+      <a href="#certs">Certs</a>
+    </nav>
+  </header>
+
+  <main class="pp-main">
+    <!-- Hero -->
+    <section class="pp-hero gradient-animated">
+      <div class="pp-hero-left">
+        <h1>Image Forgery Detection</h1>
+        <p class="muted">Deep-learning system to detect and localize manipulated regions in images (Copy-Move, Splicing).</p>
+        <div class="meta">
+          <span><strong>Role:</strong> Project Lead / Model Designer</span>
+          <span><strong>Tools:</strong> Python · OpenCV · TensorFlow/Keras</span>
+          <span><strong>Outcome:</strong> ~95% accuracy on test split (reported). </span>
+        </div>
+        <div class="cta-row">
+          <a class="btn" href="assets/demo.mp4" target="_blank">Play Demo</a>
+          <a class="btn outline" href="https://github.com/yourhandle/forgery" target="_blank">View Code</a>
+        </div>
+      </div>
+      <div class="pp-hero-right">
+        <img src="assets/forgery-demo.jpg" alt="Forgery demo" id="forgery-hero">
+      </div>
+    </section>
+
+    <!-- Overview -->
+    <section id="overview" class="pp-section">
+      <h2>Overview</h2>
+      <p>
+        This project automates detection of manipulated images using a Convolutional Neural Network (CNN). It performs preprocessing (resizing, normalization, noise analysis), trains a CNN classifier and produces both a binary authenticity decision and a heatmap overlay that highlights suspicious regions. Use cases include digital forensics, media verification and evidence validation. (Details & performance are taken from the project report.) 
+      </p>
+
+      <div class="two-col">
+        <div class="card">
+          <h3>Problem</h3>
+          <p>Images can be tampered by copy-move, splicing or advanced editing. Manual inspection is slow and error-prone.</p>
+        </div>
+        <div class="card">
+          <h3>Solution</h3>
+          <ul>
+            <li>Preprocess images (noise, EXIF checks, normalization).</li>
+            <li>CNN model trained on labeled dataset (original vs forged) to detect tampering.</li>
+            <li>Generate heatmap overlay for localization and visualization.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Architecture -->
+    <section id="tech" class="pp-section">
+      <h2>Architecture & Tech</h2>
+      <div class="two-col">
+        <div class="card">
+          <h4>Model (summary)</h4>
+          <p>Typical CNN stack — Conv → Pool → Conv → Pool → Flatten → Dense → Dropout → Softmax for binary classification. Training includes augmentation (rotate/scale), and evaluation uses precision/recall/F1. Sample code and plots were included in the project report. </p>
+        </div>
+
+        <div class="card">
+          <h4>Tech Stack</h4>
+          <p>Python, TensorFlow / Keras, OpenCV, NumPy, Matplotlib, Flask (demo web), and optional deployment on cloud (GCP/AWS) for scalable inference.</p>
+        </div>
+      </div>
+
+      <img src="assets/forgery-arch.jpg" alt="Architecture diagram" class="wide-img">
+    </section>
+
+    <!-- Results -->
+    <section id="results" class="pp-section">
+      <h2>Results & Demo</h2>
+      <p class="muted">Key results reported in the report: >90% accuracy on a test split, clear heatmap localization for splicing/copy-move cases. Users can upload images in the web demo and view overlays.</p>
+
+      <div class="grid-3">
+        <figure class="gallery">
+          <img src="assets/output1.png" alt="">
+          <figcaption>Original vs Heatmap</figcaption>
+        </figure>
+        <figure class="gallery">
+          <img src="assets/output2.png" alt="">
+          <figcaption>Detected tampered region</figcaption>
+        </figure>
+        <figure class="gallery">
+          <img src="assets/output3.png" alt="">
+          <figcaption>Dashboard preview (upload & result)</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Achievements & details pulled from resume -->
+    <section id="achieve" class="pp-section">
+      <h2>Project Highlights</h2>
+      <ul>
+        <li>Achieved high detection accuracy with a robust preprocessing pipeline. </li>
+        <li>Integrated visualization overlays (heatmaps) for explainability — useful in forensic workflows. </li>
+        <li>Implemented a simple Flask demo allowing image upload and real-time inference.</li>
+      </ul>
+
+      <div class="badges">
+        <div class="badge">
+          <img src="assets/internpe.jpeg" alt="Python cert" />
+          <span>Python — Online Modules</span>
+        </div>
+        <div class="badge">
+          <img src="assets/Forage.png" alt="Forage Cert" />
+          <span>Forage — Software Engineering Simulation (Mar 22, 2025)</span>
+        </div>
+        <div class="badge">
+          <img src="assets/SQL.png" alt="SQL Cert" />
+          <span>SQL — SQL using AI workshop</span>
+        </div>
+        <div class="badge">
+          <img src="assets/The Website Makers.jpeg" alt="The Website Makers Cert" />
+          <span>The Website Makers — Java Programming</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="pp-footer">
+      <div>
+        <strong>Bokka Bhavana</strong> · MCA Candidate · Hyderabad<br>
+        LinkedIn: <a href="https://linkedin.com/in/bhavana-bokka-9abab72bb" target="_blank">bhavana-bokka</a>
+        GitHub: <a href="https://github.com/bhavana-bokka" target="_blank">bhavana-bokka</a> · Email: bokkabhavana4@gmail.com
+      </div>
+      <div><a class="btn small" href="index.html">Back to Portfolio</a></div>
+    </footer>
+
+  </main>
+
+  <script src="project-pages.js"></script>
+</body>
+</html>
